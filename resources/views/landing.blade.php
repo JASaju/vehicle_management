@@ -45,11 +45,7 @@
 
     <main class="shell">
         <section class="hero" aria-labelledby="page-title">
-            <h1 id="page-title">Vehicle operations, organized.</h1>
-            <p class="intro">
-                Keep vehicle and driver records, maintenance, fuel activity, parking, and reports together
-                in one vehicle-management workspace.
-            </p>
+           
             <a class="button" href="{{ route('login') }}">Sign in to your workspace</a>
         </section>
 
